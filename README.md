@@ -23,6 +23,8 @@ Sistema web para constructoras: **sitio público de proyectos y showroom**, **pa
 - [CLAUDE.md](CLAUDE.md): reglas para trabajar en este repositorio
 - [Prototipo](docs/PROTOTIPO.md): cómo abrirlo, manual de uso y créditos
 
+**Alcance sin definir.** Puede venderse como página web, como web con agente de WhatsApp o como sistema con panel. Este README describe el alcance completo; los [niveles](docs/CUMPLIMIENTO.md) indican qué cambia.
+
 ## Qué resuelve
 
 El avance se cuenta por teléfono, dos asesores ofrecen la misma unidad y el material de un cliente termina despachado en otra obra.
